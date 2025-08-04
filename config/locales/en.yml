@@ -225,10 +225,13 @@ en:
     online:
       delete: '%{contact_name} is Online, please try again later'
   integration_apps:
-    # Note: webhooks and dashboard_apps don't need short_description as they use different modal components
+    # Note: webhooks, dashboard_apps, and application_apps don't need short_description as they use different modal components
     dashboard_apps:
       name: 'Dashboard Apps'
       description: 'Dashboard Apps allow you to create and embed applications that display user information, orders, or payment history, providing more context to your customer support agents.'
+    application_apps:
+      name: 'Application Apps'
+      description: 'Application Apps allow you to create and embed external applications directly in the main navigation sidebar, making them easily accessible to agents without being tied to specific conversations.'
     dyte:
       name: 'Dyte'
       short_description: 'Start video/voice calls with customers directly from Chatwoot.'

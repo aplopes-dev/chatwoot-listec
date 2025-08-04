@@ -22,6 +22,12 @@ dashboard_apps:
   i18n_key: dashboard_apps
   hook_type: account
   allow_multiple_hooks: true
+application_apps:
+  id: application_apps
+  logo: application_apps.png
+  i18n_key: application_apps
+  hook_type: account
+  allow_multiple_hooks: true
 openai:
   id: openai
   logo: openai.png

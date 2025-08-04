@@ -28,6 +28,7 @@ import csat from './modules/csat';
 import customRole from './modules/customRole';
 import customViews from './modules/customViews';
 import dashboardApps from './modules/dashboardApps';
+import applicationApps from './modules/applicationApps';
 import draftMessages from './modules/draftMessages';
 import globalConfig from 'shared/store/globalConfig';
 import inboxAssignableAgents from './modules/inboxAssignableAgents';
@@ -88,6 +89,7 @@ export default createStore({
     customRole,
     customViews,
     dashboardApps,
+    applicationApps,
     draftMessages,
     globalConfig,
     inboxAssignableAgents,

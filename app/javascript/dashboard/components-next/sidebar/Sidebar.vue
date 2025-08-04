@@ -71,6 +71,7 @@ const contactCustomViews = useMapGetter('customViews/getContactCustomViews');
 const conversationCustomViews = useMapGetter(
   'customViews/getConversationCustomViews'
 );
+const applicationApps = useMapGetter('applicationApps/getRecords');
 
 onMounted(() => {
   store.dispatch('labels/get');
@@ -80,6 +81,7 @@ onMounted(() => {
   store.dispatch('attributes/get');
   store.dispatch('customViews/get', 'conversation');
   store.dispatch('customViews/get', 'contact');
+  store.dispatch('applicationApps/get');
 });
 
 const sortedInboxes = computed(() =>
@@ -399,6 +401,13 @@ const menuItems = computed(() => {
         },
       ],
     },
+    // Application Apps - dynamically generated from store
+    ...applicationApps.value.map(app => ({
+      name: `ApplicationApp-${app.id}`,
+      label: app.title,
+      icon: 'i-lucide-external-link',
+      to: accountScopedRoute('application_app_page', { appId: app.id }),
+    })),
     {
       name: 'Settings',
       label: t('SIDEBAR.SETTINGS'),

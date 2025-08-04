@@ -235,6 +235,55 @@
         "API_ERROR": "We couldn't delete the app. Please try again later"
       }
     },
+    "APPLICATION_APPS": {
+      "TITLE": "Application Apps",
+      "HEADER_BTN_TXT": "Add a new application app",
+      "SIDEBAR_TXT": "<p><b>Application Apps</b></p><p>Application Apps allow organizations to embed external applications directly in the main navigation sidebar, making them easily accessible to agents without being tied to specific conversations. This feature allows you to create an application independently and embed that in the sidebar to provide quick access to external tools, dashboards, or resources.</p><p>When you embed your application using Application Apps in Chatwoot, your application will get the context of the conversation and contact as a window event. Implement a listener for the message event on your page to receive the context.</p><p>To add a new application app, click on the button 'Add a new application app'.</p>",
+      "DESCRIPTION": "Application Apps allow organizations to embed external applications directly in the main navigation sidebar, making them easily accessible to agents without being tied to specific conversations.",
+      "LEARN_MORE": "Learn more about Application Apps",
+      "LIST": {
+        "404": "There are no application apps configured on this account yet",
+        "LOADING": "Fetching application apps...",
+        "TABLE_HEADER": { "NAME": "Name", "ENDPOINT": "Endpoint" },
+        "EDIT_TOOLTIP": "Edit app",
+        "DELETE_TOOLTIP": "Delete app"
+      },
+      "FORM": {
+        "TITLE": {
+          "LABEL": "Name",
+          "PLACEHOLDER": "Enter a name for your application app",
+          "ERROR": "A name for the application app is required"
+        },
+        "URL": {
+          "LABEL": "Endpoint",
+          "PLACEHOLDER": "Enter the endpoint URL where your app is hosted",
+          "ERROR": "A valid URL is required"
+        },
+        "CANCEL": "Cancel"
+      },
+      "CREATE": {
+        "HEADER": "Add a new application app",
+        "FORM_SUBMIT": "Submit",
+        "API_SUCCESS": "Application app configured successfully",
+        "API_ERROR": "We couldn't create an app. Please try again later"
+      },
+      "UPDATE": {
+        "HEADER": "Edit application app",
+        "FORM_SUBMIT": "Update",
+        "API_SUCCESS": "Application app updated successfully",
+        "API_ERROR": "We couldn't update the app. Please try again later"
+      },
+      "DELETE": {
+        "CONFIRM": {
+          "TITLE": "Confirm deletion",
+          "MESSAGE": "Are you sure to delete the app - {appName}?",
+          "YES": "Yes, delete it",
+          "NO": "No, keep it"
+        },
+        "API_SUCCESS": "Application app deleted successfully",
+        "API_ERROR": "We couldn't delete the app. Please try again later"
+      }
+    },
     "LINEAR": {
       "ADD_OR_LINK_BUTTON": "Create/Link Linear Issue",
       "LOADING": "Fetching linear issues...",

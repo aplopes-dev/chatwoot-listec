@@ -6,5 +6,9 @@
       "EMPTY_STATE": "No results found"
     },
     "CLOSE": "Close"
+  },
+  "APPLICATION_APPS": {
+    "LOADING_MESSAGE": "Loading application...",
+    "NOT_FOUND": "Application app not found"
   }
 }

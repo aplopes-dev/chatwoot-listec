@@ -84,6 +84,8 @@ class Integrations::App
       account.webhooks.exists?
     when 'dashboard_apps'
       account.dashboard_apps.exists?
+    when 'application_apps'
+      account.application_apps.exists?
     else
       account.hooks.exists?(app_id: id)
     end
