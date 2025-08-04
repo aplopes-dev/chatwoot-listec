@@ -72,6 +72,7 @@ const conversationCustomViews = useMapGetter(
   'customViews/getConversationCustomViews'
 );
 const applicationApps = useMapGetter('applicationApps/getRecords');
+const currentUser = useMapGetter('getCurrentUser');
 
 onMounted(() => {
   store.dispatch('labels/get');
@@ -87,6 +88,23 @@ onMounted(() => {
 const sortedInboxes = computed(() =>
   inboxes.value.slice().sort((a, b) => a.name.localeCompare(b.name))
 );
+
+const filteredApplicationApps = computed(() => {
+  const user = currentUser.value;
+  if (!user) return [];
+
+  return applicationApps.value.filter(app => {
+    switch (app.access_level) {
+      case 'administrators':
+        return user.role === 'administrator' || user.type === 'SuperAdmin';
+      case 'agents':
+        return user.role === 'administrator' || user.role === 'agent' || user.type === 'SuperAdmin';
+      case 'all':
+      default:
+        return true;
+    }
+  });
+});
 
 const closeMobileSidebar = () => {
   if (!props.isMobileSidebarOpen) return;
@@ -401,11 +419,11 @@ const menuItems = computed(() => {
         },
       ],
     },
-    // Application Apps - dynamically generated from store
-    ...applicationApps.value.map(app => ({
+    // Application Apps - dynamically generated from store with role-based filtering
+    ...filteredApplicationApps.value.map(app => ({
       name: `ApplicationApp-${app.id}`,
       label: app.title,
-      icon: 'i-lucide-external-link',
+      icon: app.icon || 'i-lucide-external-link',
       to: accountScopedRoute('application_app_page', { appId: app.id }),
     })),
     {

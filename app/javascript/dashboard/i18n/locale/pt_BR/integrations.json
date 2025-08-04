@@ -264,6 +264,17 @@
           "LABEL": "Endpoint",
           "PLACEHOLDER": "Digite a URL do endpoint onde seu aplicativo está hospedado",
           "ERROR": "É necessário uma URL válida"
+        },
+        "ICON": {
+          "LABEL": "Ícone",
+          "ERROR": "Por favor, selecione um ícone para o aplicativo de navegação"
+        },
+        "ACCESS_LEVEL": {
+          "LABEL": "Nível de Acesso",
+          "ERROR": "Por favor, selecione quem pode acessar este aplicativo de navegação",
+          "ALL": "Todos os Usuários",
+          "ADMINISTRATORS": "Apenas Administradores",
+          "AGENTS": "Administradores e Agentes"
         }
       },
       "CREATE": {

@@ -258,6 +258,17 @@
           "LABEL": "Endpoint",
           "PLACEHOLDER": "Enter the endpoint URL where your app is hosted",
           "ERROR": "A valid URL is required"
+        },
+        "ICON": {
+          "LABEL": "Icon",
+          "ERROR": "Please select an icon for the application app"
+        },
+        "ACCESS_LEVEL": {
+          "LABEL": "Access Level",
+          "ERROR": "Please select who can access this application app",
+          "ALL": "All Users",
+          "ADMINISTRATORS": "Administrators Only",
+          "AGENTS": "Administrators and Agents"
         }
       },
       "CREATE": {

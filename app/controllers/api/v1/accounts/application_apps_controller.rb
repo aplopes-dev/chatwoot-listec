@@ -24,7 +24,7 @@ class Api::V1::Accounts::ApplicationAppsController < Api::V1::Accounts::BaseCont
   private
 
   def fetch_application_apps
-    @application_apps = Current.account.application_apps
+    @application_apps = Current.account.application_apps.accessible_by(Current.user)
   end
 
   def fetch_application_app
@@ -34,6 +34,8 @@ class Api::V1::Accounts::ApplicationAppsController < Api::V1::Accounts::BaseCont
   def permitted_payload
     params.require(:application_app).permit(
       :title,
+      :icon,
+      :access_level,
       content: [:url, :type]
     )
   end
