@@ -6,5 +6,9 @@
       "EMPTY_STATE": "Nenhum resultado encontrado"
     },
     "CLOSE": "Fechar"
+  },
+  "APPLICATION_APPS": {
+    "LOADING_MESSAGE": "Carregando aplicativo...",
+    "NOT_FOUND": "Aplicativo de navegação não encontrado"
   }
 }

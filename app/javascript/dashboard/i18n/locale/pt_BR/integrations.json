@@ -238,6 +238,59 @@
         "API_ERROR": "Não conseguimos excluir o aplicativo. Por favor, tente novamente mais tarde"
       }
     },
+    "APPLICATION_APPS": {
+      "TITLE": "Aplicativos de Navegação",
+      "HEADER_BTN_TXT": "Adicionar um novo aplicativo de navegação",
+      "SIDEBAR_TXT": "<p><b>Aplicativos de Navegação</b></p><p>Os Aplicativos de Navegação permitem que as organizações incorporem aplicações externas diretamente na barra lateral principal, tornando-as facilmente acessíveis aos agentes sem estarem vinculadas a conversas específicas. Este recurso permite que você crie uma aplicação independente e a incorpore na barra lateral para fornecer acesso rápido a ferramentas externas, painéis ou recursos.</p><p>Quando você incorpora sua aplicação usando os Aplicativos de Navegação no Chatwoot, sua aplicação receberá o contexto da conversa e contato como um evento de janela. Implemente um ouvinte para o evento de mensagem em sua página para receber o contexto.</p><p>Para adicionar um novo aplicativo de navegação, clique no botão 'Adicionar um novo aplicativo de navegação'.</p>",
+      "DESCRIPTION": "Os Aplicativos de Navegação permitem que organizações incorporem aplicações externas diretamente na barra lateral principal, tornando-as facilmente acessíveis aos agentes sem estarem vinculadas a conversas específicas.",
+      "LEARN_MORE": "Saiba mais sobre Aplicativos de Navegação",
+      "LIST": {
+        "404": "Ainda não há aplicativos de navegação configurados nesta conta",
+        "LOADING": "Buscando aplicativos de navegação...",
+        "TABLE_HEADER": {
+          "NAME": "Nome",
+          "ENDPOINT": "Endpoint"
+        },
+        "EDIT_TOOLTIP": "Editar aplicativo",
+        "DELETE_TOOLTIP": "Excluir aplicativo"
+      },
+      "FORM": {
+        "TITLE": {
+          "LABEL": "Nome",
+          "PLACEHOLDER": "Digite um nome para o aplicativo de navegação",
+          "ERROR": "É necessário um nome para o aplicativo de navegação"
+        },
+        "URL": {
+          "LABEL": "Endpoint",
+          "PLACEHOLDER": "Digite a URL do endpoint onde seu aplicativo está hospedado",
+          "ERROR": "É necessário uma URL válida"
+        }
+      },
+      "CREATE": {
+        "HEADER": "Adicionar um novo aplicativo de navegação",
+        "FORM_SUBMIT": "Enviar",
+        "FORM_CANCEL": "Cancelar",
+        "API_SUCCESS": "Aplicativo de navegação configurado com sucesso",
+        "API_ERROR": "Não conseguimos criar o aplicativo. Por favor, tente novamente mais tarde"
+      },
+      "UPDATE": {
+        "HEADER": "Editar aplicativo de navegação",
+        "FORM_SUBMIT": "Atualizar",
+        "FORM_CANCEL": "Cancelar",
+        "API_SUCCESS": "Aplicativo de navegação atualizado com sucesso",
+        "API_ERROR": "Não conseguimos atualizar o aplicativo. Por favor, tente novamente mais tarde"
+      },
+      "DELETE": {
+        "CONFIRM": {
+          "TITLE": "Confirmar exclusão",
+          "MESSAGE": "Tem certeza que deseja excluir o aplicativo - {appName}?",
+          "YES": "Sim, excluir",
+          "NO": "Não, manter"
+        },
+        "API_SUCCESS": "Aplicativo de navegação excluído com sucesso",
+        "API_ERROR": "Não conseguimos excluir o aplicativo. Por favor, tente novamente mais tarde"
+      }
+    },
     "LINEAR": {
       "ADD_OR_LINK_BUTTON": "Criar/Ligar Issue Linear",
       "LOADING": "Buscando problemas lineares...",

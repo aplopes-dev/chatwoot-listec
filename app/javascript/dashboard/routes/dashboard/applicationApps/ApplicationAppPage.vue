@@ -37,13 +37,13 @@ export default {
 </script>
 
 <template>
-  <div class="flex flex-col h-full">
-    <div class="flex items-center justify-between p-4 border-b border-n-weak bg-n-background">
+  <div class="flex flex-col h-full w-full">
+    <div class="flex items-center justify-between p-4 border-b border-n-weak bg-n-background w-full">
       <h1 class="text-lg font-semibold text-n-slate-12">
         {{ appTitle }}
       </h1>
     </div>
-    <div class="flex-1 min-h-0">
+    <div class="flex-1 min-h-0 w-full">
       <ApplicationAppFrame
         v-if="currentApp"
         :config="appConfig"
@@ -52,7 +52,7 @@ export default {
       />
       <div
         v-else
-        class="flex items-center justify-center h-full text-n-slate-11"
+        class="flex items-center justify-center h-full w-full text-n-slate-11"
       >
         <p>{{ $t('APPLICATION_APPS.NOT_FOUND') }}</p>
       </div>

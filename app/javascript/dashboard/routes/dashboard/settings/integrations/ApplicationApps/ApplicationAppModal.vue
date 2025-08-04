@@ -111,55 +111,62 @@ export default {
 </script>
 
 <template>
-  <woot-modal :show.sync="show" :on-close="closeModal">
-    <woot-modal-header :header-title="header" />
-    <form class="flex flex-col w-full" @submit.prevent="submit">
-      <div class="w-full">
-        <label :class="{ error: v$.app.title.$error }">
-          {{ $t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.TITLE.LABEL') }}
-          <input
-            v-model.trim="app.title"
-            type="text"
-            :placeholder="
-              $t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.TITLE.PLACEHOLDER')
-            "
-            @blur="v$.app.title.$touch"
-          />
-          <span v-if="v$.app.title.$error" class="message">
-            {{ $t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.TITLE.ERROR') }}
-          </span>
-        </label>
-      </div>
-
-      <div class="w-full">
-        <label :class="{ error: v$.app.content.url.$error }">
-          {{ $t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.URL.LABEL') }}
-          <input
-            v-model.trim="app.content.url"
-            type="url"
-            :placeholder="
-              $t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.URL.PLACEHOLDER')
-            "
-            @blur="v$.app.content.url.$touch"
-          />
-          <span v-if="v$.app.content.url.$error" class="message">
-            {{ $t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.URL.ERROR') }}
-          </span>
-        </label>
-      </div>
-
-      <div class="flex flex-row justify-end gap-2 py-2 px-0 w-full">
-        <NextButton
-          :button-text="$t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.CANCEL')"
-          variant="clear"
-          @click="closeModal"
+  <woot-modal :show="show" :on-close="closeModal">
+    <div class="flex flex-col h-auto overflow-auto">
+      <woot-modal-header :header-title="header" />
+      <form class="w-full" @submit.prevent="submit">
+        <woot-input
+          v-model="app.title"
+          :class="{ error: v$.app.title.$error }"
+          class="w-full"
+          :label="$t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.TITLE.LABEL')"
+          :placeholder="
+            $t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.TITLE.PLACEHOLDER')
+          "
+          :error="
+            v$.app.title.$error
+              ? $t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.TITLE.ERROR')
+              : null
+          "
+          data-testid="app-title"
+          @input="v$.app.title.$touch"
+          @blur="v$.app.title.$touch"
         />
-        <NextButton
-          type="submit"
-          :button-text="submitButtonLabel"
-          :loading="isLoading"
+        <woot-input
+          v-model="app.content.url"
+          :class="{ error: v$.app.content.url.$error }"
+          class="w-full"
+          :label="$t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.URL.LABEL')"
+          :placeholder="
+            $t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.URL.PLACEHOLDER')
+          "
+          :error="
+            v$.app.content.url.$error
+              ? $t('INTEGRATION_SETTINGS.APPLICATION_APPS.FORM.URL.ERROR')
+              : null
+          "
+          data-testid="app-url"
+          @input="v$.app.content.url.$touch"
+          @blur="v$.app.content.url.$touch"
         />
-      </div>
-    </form>
+        <div class="flex flex-row justify-end w-full gap-2 px-0 py-2">
+          <NextButton
+            faded
+            slate
+            type="reset"
+            :label="
+              $t(`INTEGRATION_SETTINGS.APPLICATION_APPS.${mode}.FORM_CANCEL`)
+            "
+            @click.prevent="closeModal"
+          />
+          <NextButton
+            type="submit"
+            :label="submitButtonLabel"
+            :disabled="v$.$invalid"
+            :is-loading="isLoading"
+          />
+        </div>
+      </form>
+    </div>
   </woot-modal>
 </template>

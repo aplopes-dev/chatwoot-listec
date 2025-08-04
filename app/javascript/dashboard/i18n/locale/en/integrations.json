@@ -258,18 +258,19 @@
           "LABEL": "Endpoint",
           "PLACEHOLDER": "Enter the endpoint URL where your app is hosted",
           "ERROR": "A valid URL is required"
-        },
-        "CANCEL": "Cancel"
+        }
       },
       "CREATE": {
         "HEADER": "Add a new application app",
         "FORM_SUBMIT": "Submit",
+        "FORM_CANCEL": "Cancel",
         "API_SUCCESS": "Application app configured successfully",
         "API_ERROR": "We couldn't create an app. Please try again later"
       },
       "UPDATE": {
         "HEADER": "Edit application app",
         "FORM_SUBMIT": "Update",
+        "FORM_CANCEL": "Cancel",
         "API_SUCCESS": "Application app updated successfully",
         "API_ERROR": "We couldn't update the app. Please try again later"
       },

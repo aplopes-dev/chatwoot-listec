@@ -211,10 +211,13 @@ pt_BR:
     online:
       delete: '%{contact_name} está Online, por favor, tente novamente mais tarde'
   integration_apps:
-    #Note: webhooks and dashboard_apps don't need short_description as they use different modal components
+    #Note: webhooks, dashboard_apps, and application_apps don't need short_description as they use different modal components
     dashboard_apps:
       name: 'Painel de Aplicativos'
       description: 'O Painel de Aplicativos permite que você crie e incorpore aplicativos que exibem informações, pedidos ou histórico de pagamento, fornecendo mais contexto aos seus agentes de suporte ao cliente.'
+    application_apps:
+      name: 'Aplicativos de Navegação'
+      description: 'Os Aplicativos de Navegação permitem incorporar aplicações externas diretamente na barra lateral principal, tornando-as facilmente acessíveis aos agentes sem estarem vinculadas a conversas específicas.'
     dyte:
       name: 'Dyte'
       short_description: 'Iniciar chamadas de vídeo/voz com clientes diretamente do Chatwoot.'
